@@ -41,4 +41,77 @@
     <string name="entrar">Entrar</string>
     <string name="nao_tem_uma_conta_cadastre_se">Não tem uma conta? Cadastre-se</string>
     <string name="criar">Criar</string>
+
+    <!-- Previsão da safra -->
+    <string name="nav_previsao">Previsão</string>
+    <string name="previsao_titulo">Previsão da Safra</string>
+    <string name="previsao_carregando">Carregando modelo de previsão…</string>
+    <string name="previsao_subtitulo">Safra %1$d · estimativa regional para %2$d municípios de MG</string>
+    <string name="previsao_erro_carregar">Não foi possível carregar o arquivo de previsão.</string>
+    <string name="previsao_municipio">Município da lavoura</string>
+    <string name="previsao_municipio_ajuda">Digite para buscar (Minas Gerais)</string>
+    <string name="previsao_hectares">Área da lavoura (hectares)</string>
+    <string name="previsao_calcular">Calcular previsão</string>
+    <string name="previsao_selecione_municipio">Selecione um município da lista</string>
+    <string name="previsao_informe_hectares">Informe uma área maior que zero</string>
+    <string name="previsao_producao_estimada">Produção estimada</string>
+    <string name="previsao_sacas">%1$s sacas</string>
+    <string name="previsao_detalhe_calculo">%1$s sc/ha × %2$s ha · %3$s, safra %4$d</string>
+    <string name="previsao_faixa">Faixa de 80%%: %1$s a %2$s sacas
+(%3$s a %4$s sc/ha)</string>
+    <string name="previsao_confiabilidade_normal">Confiabilidade normal</string>
+    <string name="previsao_confiabilidade_baixa">Confiabilidade baixa</string>
+    <string name="previsao_confiabilidade_normal_detalhe">Em 8 de cada 10 safras, a produção real deve ficar dentro dessa faixa.</string>
+    <string name="previsao_confiabilidade_baixa_detalhe">O município tem pouca área colhida ou dados do IBGE repetidos de um ano para outro. Use a previsão com cautela.</string>
+    <string name="previsao_por_que">Por que esse número?</string>
+    <string name="previsao_explicacao">A previsão parte da média dos últimos 5 anos do município (%1$s sc/ha). Cada fator abaixo aumenta ou diminui esse valor, somando %2$s sc/ha, até chegar a %3$s sc/ha.</string>
+    <string name="previsao_grafico_unidade">sacas de 60 kg por hectare</string>
+    <string name="previsao_media_5_anos">Média dos últimos 5 anos</string>
+    <string name="previsao_media_5_anos_sua_area">Média dos últimos 5 anos</string>
+    <string name="previsao_previsao">Previsão</string>
+    <string name="previsao_fator_safra_anterior">Safra do ano anterior</string>
+    <string name="previsao_fator_bienalidade">Bienalidade (2 anos atrás)</string>
+    <string name="previsao_fator_ibge">Estimativa IBGE para MG</string>
+    <string name="previsao_fator_ajuste">Ajuste do modelo</string>
+    <string name="previsao_na_sua_area">Na sua área</string>
+    <string name="previsao_valor_sacas">%1$s sacas</string>
+    <string name="previsao_nota_arredondamento">Valores arredondados; a soma pode diferir ligeiramente do total.</string>
+    <string name="previsao_historico_titulo">Histórico do município</string>
+    <string name="previsao_hist_resumo">Safra anterior: %1$s sc/ha
+Safra de 2 anos atrás: %2$s sc/ha
+Média dos últimos 5 anos: %3$s sc/ha</string>
+    <string name="previsao_sobre_titulo">Sobre a previsão</string>
+    <string name="previsao_modelo_info">Modelo de regressão Ridge treinado com dados públicos do IBGE (PAM e LSPA) de municípios de Minas Gerais. Estimativa do IBGE para MG em %1$s: %2$s sc/ha (%3$s%% sobre a média de %4$s sc/ha dos 5 anos anteriores). Erro médio esperado: %5$s%%.</string>
+    <string name="previsao_aviso_lspa">A previsão acompanha a estimativa do IBGE para Minas Gerais: se ela for revisada, a previsão também muda.</string>
+
+    <!-- Assistente (LLM) -->
+    <string name="assistente_titulo">Assistente da Safra</string>
+    <string name="assistente_abrir">Tirar dúvidas com o assistente</string>
+    <string name="assistente_voltar">Voltar</string>
+    <string name="assistente_enviar">Enviar pergunta</string>
+    <string name="assistente_hint">Pergunte sobre a previsão ou a colheita</string>
+    <string name="assistente_carregando">Carregando seus dados…</string>
+    <string name="assistente_sem_previsao">Calcule a previsão na aba Previsão antes de usar o assistente.</string>
+    <string name="assistente_erro_config">Assistente indisponível. Verifique se o Firebase AI Logic está ativado no projeto.</string>
+    <string name="assistente_aviso_privacidade">Respostas geradas por IA (Gemini). Os nomes dos funcionários não são enviados; os números oficiais estão no quadro acima.</string>
+    <string name="assistente_boas_vindas">Olá! Posso explicar a previsão da safra em %1$s e responder sobre a sua colheita e o acerto dos funcionários. O que você quer saber?</string>
+    <string name="assistente_resumo">%1$s · %2$s ha · safra %3$d
+Previsão: %4$s sacas (faixa de 80%%: %5$s a %6$s)
+%7$s sc/ha · %8$s</string>
+    <string name="assistente_conf_normal">confiabilidade normal</string>
+    <string name="assistente_conf_baixa">confiabilidade baixa</string>
+    <string name="assistente_digitando">Pensando…</string>
+    <string name="assistente_erro_resposta">Não consegui responder agora. Verifique a internet e tente novamente.</string>
+    <string name="assistente_erro_permissao">O assistente não está liberado neste projeto do Firebase. Ative o Firebase AI Logic (Gemini Developer API) no console do Firebase.</string>
+    <string name="assistente_erro_app_check">O Firebase exige App Check para o assistente. Desative a aplicação obrigatória do App Check para o Firebase AI Logic no console do Firebase.</string>
+    <string name="assistente_erro_creditos">Os créditos da Gemini API deste projeto acabaram. Adicione créditos ou ajuste o faturamento no Google AI Studio.</string>
+    <string name="assistente_erro_cota">O limite de uso do assistente foi atingido. Tente novamente mais tarde.</string>
+    <string name="assistente_erro_bloqueado">Não posso responder a essa pergunta. Tente reformular.</string>
+    <string name="assistente_erro_modelo">O modelo de IA configurado no App não está disponível. Atualize o nome do modelo.</string>
+    <string name="assistente_erro_generico">Não consegui responder agora. Tente novamente em instantes.</string>
+    <string name="assistente_aviso_numeros">Atenção: estes números não constam nos dados do App: %1$s. Confira antes de usar.</string>
+    <string name="assistente_sugestao_1">Por que a previsão deu esse valor?</string>
+    <string name="assistente_sugestao_2">Quanto devo pagar a cada funcionário?</string>
+    <string name="assistente_sugestao_3">Qual talhão produziu mais?</string>
+    <string name="assistente_sugestao_4">O que é a faixa de 80%?</string>
 </resources>

@@ -45,7 +45,12 @@ dependencies {
     implementation(libs.material)
     implementation(libs.constraintlayout)
     implementation(libs.firebase.auth)
+    // Assistente com LLM (Gemini via Firebase AI Logic) + dependências da API Java (futures)
+    implementation(libs.firebase.ai)
+    implementation(libs.guava)
+    implementation(libs.reactive.streams)
     testImplementation(libs.junit)
+    testImplementation(libs.org.json)
     androidTestImplementation(libs.ext.junit)
     androidTestImplementation(libs.espresso.core)
 }
